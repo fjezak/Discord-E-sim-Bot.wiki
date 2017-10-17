@@ -1,4 +1,4 @@
-### 19.10.2017 Rozpoczęcie prac koncepcyjnych
+### 19.10.2017### - Rozpoczęcie prac koncepcyjnych
  
 ### 16.11.2017
 
