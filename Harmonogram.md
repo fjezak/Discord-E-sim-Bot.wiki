@@ -2,6 +2,6 @@
  
 **16.11.2017**  Uruchomienie klienta Discord
 
-**30.11.2017** Implementacja funkcjonalności
+**14.12.2017** Implementacja funkcjonalności
 
-**14.12.2017**  Zakończenie prac. Przedstawienie działania gotowej aplikacji 
+**??.01.2018**  Zakończenie prac. Przedstawienie działania gotowej aplikacji 
